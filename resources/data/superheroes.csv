@@ -1,0 +1,21 @@
+Name,Cape,Mask,Underwear Outside,Good,Has Superpowers,Uses Gadgets,Strength
+Batman,1,1,1,1,0,1,70
+Superman,1,0,1,1,1,0,95
+Spiderman,0,1,0,1,1,0,85
+Flash,0,0,0,1,1,0,90
+Riddler,0,1,0,0,0,1,65
+Penguin,0,0,0,0,0,1,50
+Joker,0,1,0,0,0,1,60
+Homelander,1,0,1,0,1,0,98
+Green Lantern,1,0,0,1,1,0,88
+Daredevil,0,1,0,1,1,0,75
+Loki,1,1,0,0,1,1,85
+Doctor Doom,1,1,1,0,1,1,80
+Iron Man,0,0,0,1,1,1,85
+Thor,1,0,0,1,1,0,95
+Hulk,0,0,0,1,1,0,100
+Black Widow,0,0,0,1,1,1,75
+Hawkeye,0,0,0,1,1,1,70
+Captain America,1,0,0,1,1,0,90
+Thanos,0,0,0,0,1,0,95
+Ultron,0,0,0,0,1,0,85

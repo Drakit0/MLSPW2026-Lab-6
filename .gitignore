@@ -1,0 +1,7 @@
+**/__pycache__/
+**/.vscode/
+**/.pytest_cache/
+**/*_completed.py
+**/*_completed.ipynb
+**/*_sol.py
+**/*_sol.ipynb
